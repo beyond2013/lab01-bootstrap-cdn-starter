@@ -1,2 +1,7 @@
-# lab01-bootstrap-cdn-starter
-First Lab Assignment for Web Technologies 
+# Lab 01: Bootstrap CDN
+
+Follow the instructions in `instructions.md`.
+
+## Submission
+- Modify index.html
+- Commit and push your changes
